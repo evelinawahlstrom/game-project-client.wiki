@@ -6,6 +6,7 @@ Components
 - Result
 
 Actions
+- Auth 
 - Restart game
 - Adding symbol/playing game 
 
