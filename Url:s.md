@@ -7,7 +7,7 @@ https://medium.com/@marcinbaraniecki/tic-tac-toe-game-in-react-and-redux-155beef
 **The tic-tac frontend repo:**
 https://github.com/belfz/tic-tac-react
 
-**Using socketio **
+**Using socketio**
 https://github.com/hgmallar/TicTacToe/blob/master/models/seeds.sql
 
 **Interactive react-redux JS/CSS**
