@@ -10,8 +10,11 @@ Actions
 - Adding symbol/playing game 
 
 Reducer - 1 reducer
-- Add symbol 
-  --> start new game (same reducer)
+- combineReducers - index.js
+- user reducer - user.js
+- Add symbol - game.js
+  --> start new game 
+
 
 Game logic 
 - Logic, XXX in a row
