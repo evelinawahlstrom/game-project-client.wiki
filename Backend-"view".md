@@ -16,4 +16,7 @@ post /home - Signup
 post /login - Login
 put /start-game - Lobby
 
-Implement stream on every endpoint (?)
+Implement stream (or socket.io) on every endpoint (?)
+
+- Count wins/loss for each player: https://github.com/hgmallar/TicTacToe/blob/master/models/users.js
+- Updates a users score: https://github.com/hgmallar/TicTacToe/blob/master/routes/apiRoutes.js
