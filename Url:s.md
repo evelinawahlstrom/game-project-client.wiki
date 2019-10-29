@@ -12,3 +12,9 @@ https://github.com/hgmallar/TicTacToe/blob/master/models/seeds.sql
 
 **Interactive react-redux JS/CSS**
 https://codepen.io/knowellG/pen/WxWQVm
+
+**Backend REST API**
+https://github.com/fmenegossi/express-tic-tac-toe
+
+**Frontend TTT**
+https://github.com/hieudt/redux-tic-tac-toe/blob/master/src/components/Board.js
