@@ -1,6 +1,26 @@
 **MODELS**
 https://www.vertabelo.com/blog/a-database-model-for-simple-board-games/ 
 
+**SIMPLE VERSION - IMPLEMENT IN OUR GAME**
+1. User 
+- name (unique:
+- password
+- game_id 
+
+2. Game (lobby)
+- id
+- max nr of players
+- start/endtime
+- player start_id
+- result
+
+3. Moves 
+- Pieces
+- Row
+- Column
+
+**COMPLEX VERSION **
+
 1. Player/user
 - name: unique
 - password
