@@ -1,4 +1,7 @@
 **MODELS**
+
+- https://www.vertabelo.com/blog/a-database-model-for-simple-board-games/ 
+
 1. Player/user
 - name: unique
 - password
@@ -33,7 +36,6 @@
 6. LOBBY
 - Store games, see if full or not (?)
 
-https://www.vertabelo.com/blog/a-database-model-for-simple-board-games/ 
 
 Implement stream (or socket.io) on every endpoint (?)
 
