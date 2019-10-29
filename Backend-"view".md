@@ -1,7 +1,7 @@
 **MODELS**
 https://www.vertabelo.com/blog/a-database-model-for-simple-board-games/ 
 
-** A. SIMPLE VERSION - IMPLEMENT IN OUR GAME**
+**A. SIMPLE VERSION - IMPLEMENT IN OUR GAME**
 1. User 
 - name (unique:
 - password
