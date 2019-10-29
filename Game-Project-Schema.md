@@ -13,9 +13,10 @@ Welcome to the game-project wiki!
 
 
 **Backend**
-   • Stream -backend
+   - Stream -backend
    • Dependencies: cors, express, sequelize, postgreSQL (image), jwt, bcrypt
    • Sequelize-model - the board, the structure of it
    • Model (postgreSQL connect to model), table
    • Which endpoints should my REST API have?
    • Requests, responses
+   - https://github.com/fmenegossi/express-tic-tac-toe 
