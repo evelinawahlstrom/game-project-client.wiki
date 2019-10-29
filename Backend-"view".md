@@ -15,7 +15,7 @@ https://www.vertabelo.com/blog/a-database-model-for-simple-board-games/
 - result
 
 3. Moves 
-- Pieces
+- Pieces (X, O)
 - Row
 - Column
 
