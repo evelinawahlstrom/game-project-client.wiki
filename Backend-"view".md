@@ -1,6 +1,5 @@
 **MODELS**
-
-- https://www.vertabelo.com/blog/a-database-model-for-simple-board-games/ 
+https://www.vertabelo.com/blog/a-database-model-for-simple-board-games/ 
 
 1. Player/user
 - name: unique
@@ -35,7 +34,6 @@
 
 6. LOBBY
 - Store games, see if full or not (?)
-
 
 Implement stream (or socket.io) on every endpoint (?)
 
