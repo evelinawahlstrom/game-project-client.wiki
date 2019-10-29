@@ -1,20 +1,39 @@
-1. Table 1
-- Model: User/player
-- router
+**MODELS**
+1. Player/user
+- name: unique
+- password
 
-2. Table 2
--  Model: Lobby 
--  router
+2. Participant
+- id
+- player_id
+- game_id
+- score
 
-3. Table 3
-- Model: Board 
-- router
+3. Game
+- start
+- id
+- max nr players
+- player started id
+- move/game time limit
+- result_id
 
+4. MOVE
+- id
+- game_id
+- piece_id
+- participant_id
+- move type id
+- move order
+- move notation (?)
 
-Endpoints:
-post /home - Signup
-post /login - Login
-put /start-game - Lobby
+5. Result - storing all possible endings of a game (win on either side, draw...)
+- id 
+- description 
+
+6. LOBBY
+- Store games, see if full or not (?)
+
+https://www.vertabelo.com/blog/a-database-model-for-simple-board-games/ 
 
 Implement stream (or socket.io) on every endpoint (?)
 
