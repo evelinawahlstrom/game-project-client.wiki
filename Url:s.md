@@ -16,5 +16,8 @@ https://codepen.io/knowellG/pen/WxWQVm
 **Backend REST API**
 https://github.com/fmenegossi/express-tic-tac-toe
 
+**GAME LOGIC**
+https://itnext.io/build-a-tic-tac-toe-game-with-react-redux-babel-webpack-and-material-ui-part-2-of-5-1608f247690d
+
 **Frontend TTT**
 https://github.com/hieudt/redux-tic-tac-toe/blob/master/src/components/Board.js
