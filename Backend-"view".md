@@ -19,7 +19,7 @@ https://www.vertabelo.com/blog/a-database-model-for-simple-board-games/
 - Row
 - Column
 
-**COMPLEX VERSION **
+**COMPLEX VERSION**
 
 1. Player/user
 - name: unique
