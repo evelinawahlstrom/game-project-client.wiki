@@ -21,3 +21,6 @@ https://itnext.io/build-a-tic-tac-toe-game-with-react-redux-babel-webpack-and-ma
 
 **Frontend TTT**
 https://github.com/hieudt/redux-tic-tac-toe/blob/master/src/components/Board.js
+
+**Frontend components**
+https://github.com/adhrinae/react-tic-tac-toe/tree/master/src/components
