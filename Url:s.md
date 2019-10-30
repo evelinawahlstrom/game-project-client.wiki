@@ -24,3 +24,5 @@ https://github.com/hieudt/redux-tic-tac-toe/blob/master/src/components/Board.js
 
 **Frontend components**
 https://github.com/adhrinae/react-tic-tac-toe/tree/master/src/components
+
+https://medium.com/@thekevinwang/react-%EF%B8%8F-tic-tac-toe-%EF%B8%8F%E2%83%A3-extras-88e68f025772
