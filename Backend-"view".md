@@ -1,6 +1,8 @@
 **MODELS**
 https://www.vertabelo.com/blog/a-database-model-for-simple-board-games/ 
 
+https://www.vertabelo.com/blog/tutorial-how-to-develop-a-simple-tic-tac-toe-game-with-spring-boot-and-angularjs/#the-move-table
+
 **A. SIMPLE VERSION - IMPLEMENT IN OUR GAME**
 1. User 
 - name (unique:
